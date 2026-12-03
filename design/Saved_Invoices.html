@@ -1,0 +1,474 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-container-highest":"#d3e4fe","on-secondary-fixed":"#131b2e","surface-container-high":"#dce9ff","on-error-container":"#93000a","primary-container":"#00873a","tertiary":"#006a34","inverse-surface":"#213145","outline":"#6e7b6c","tertiary-container":"#008644","inverse-primary":"#62df7d","surface-dim":"#cbdbf5","surface-container-lowest":"#ffffff","surface-container":"#e5eeff","outline-variant":"#bdcaba","on-tertiary-container":"#f6fff3","on-primary-fixed":"#002109","surface-variant":"#d3e4fe","surface-tint":"#006e2d","background":"#f8f9ff","on-secondary":"#ffffff","tertiary-fixed":"#6dfe9c","primary":"#006b2c","tertiary-fixed-dim":"#4de082","on-surface-variant":"#3e4a3d","on-secondary-container":"#5c647a","primary-fixed":"#7ffc97","inverse-on-surface":"#eaf1ff","on-background":"#0b1c30","on-tertiary":"#ffffff","on-surface":"#0b1c30","secondary-container":"#dae2fd","surface-container-low":"#eff4ff","primary-fixed-dim":"#62df7d","secondary":"#565e74","on-tertiary-fixed":"#00210c","on-primary":"#ffffff","on-secondary-fixed-variant":"#3f465c","secondary-fixed":"#dae2fd","secondary-fixed-dim":"#bec6e0","error":"#ba1a1a","error-container":"#ffdad6","surface":"#f8f9ff","on-tertiary-fixed-variant":"#005227","on-error":"#ffffff","on-primary-container":"#f7fff2","surface-bright":"#f8f9ff","on-primary-fixed-variant":"#005320"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-md":"1rem","margin-desktop":"2.5rem","gutter-desktop":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-xl":"2.5rem","gutter":"1.25rem","margin-tablet":"1.5rem","space-sm":"0.5rem","margin":"1rem"},"fontFamily":{"label-numeric-md":["JetBrains Mono"],"label-meta":["Hanken Grotesk"],"display-lg-mobile":["Hanken Grotesk"],"body-lg":["Hanken Grotesk"],"headline-lg":["Hanken Grotesk"],"headline-sm":["Hanken Grotesk"],"display-lg":["Hanken Grotesk"],"headline-md":["Hanken Grotesk"],"label-numeric-sm":["JetBrains Mono"],"body-sm":["Hanken Grotesk"],"label-numeric-lg":["JetBrains Mono"],"body-md":["Hanken Grotesk"]},"fontSize":{"label-numeric-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"label-meta":["11px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"600"}],"display-lg-mobile":["30px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-numeric-sm":["12px",{"lineHeight":"16px","fontWeight":"500"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-numeric-lg":["20px",{"lineHeight":"24px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-56 bg-surface-container-low z-50 flex flex-col justify-between py-space-md px-space-sm"><div class="flex flex-col gap-space-lg"><div class="px-space-sm flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">receipt_long</span></div><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">BillPulse</span></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-bold"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="bill-generator" href="#"><span class="material-symbols-outlined text-[20px]">point_of_sale</span><span>Bill Generator</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="templates" href="#"><span class="material-symbols-outlined text-[20px]">description</span><span>Templates</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-body-md text-body-md transition-colors bg-primary-container text-on-primary-container font-bold" data-path="saved-invoices" href="#"><span class="material-symbols-outlined text-[20px]">folder_open</span><span>Saved Invoices</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="analytics" href="#"><span class="material-symbols-outlined text-[20px]">analytics</span><span>Analytics</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a></nav></div><div class="px-space-sm"><div class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg bg-tertiary-fixed text-on-tertiary-fixed"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="font-label-meta text-label-meta uppercase">POS-04 Online</span></div></div></aside><div class="pl-56"><header class="fixed top-0 left-56 right-0 h-14 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container-low"><span class="font-label-meta text-label-meta uppercase text-on-surface-variant">Invoice</span><span class="font-label-numeric-sm text-label-numeric-sm text-on-surface">#BP-2024-8841</span></div></div><div class="flex items-center gap-space-md"><button class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface transition-colors" type="button"><span class="font-label-numeric-sm text-label-numeric-sm">PKR Rs.</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></button><button class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-14 bg-surface"><div class="flex flex-col w-full">
+<div class="px-margin-desktop py-space-lg flex flex-col gap-space-lg">
+<!-- Header & Primary Actions -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-meta text-label-meta uppercase text-primary">Ledger Archive</span>
+<span class="font-label-meta text-label-meta text-on-surface-variant">/</span>
+<span class="font-label-meta text-label-meta uppercase text-on-surface-variant">POS-04</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Saved Invoices</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Manage, search, and export historical POS receipts and customer bills.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface shadow-sm hover:bg-surface-container-low transition-all font-body-md text-body-md font-medium" id="exportCsvBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">download</span>
+<span>Export CSV</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-primary text-on-primary shadow-sm hover:bg-primary-container active:translate-y-px transition-all font-body-md text-body-md font-semibold" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>New Bill</span>
+</button>
+</div>
+</div>
+<!-- 4 Compact KPI Summary Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
+<!-- KPI 1: Total Invoices -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-meta text-label-meta uppercase text-on-surface-variant">Total Invoices</span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-numeric-sm text-label-numeric-sm">+12%</span>
+</div>
+<div class="flex items-end justify-between gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-numeric-lg text-label-numeric-lg text-on-surface">1,284</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">this month</span>
+</div>
+<svg aria-hidden="true" class="w-16 h-8 text-primary" fill="none" viewBox="0 0 64 32">
+<path d="M2 26L14 20L24 23L36 12L48 15L62 4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path>
+<circle cx="62" cy="4" fill="currentColor" r="2.5"></circle>
+</svg>
+</div>
+</div>
+<!-- KPI 2: Settled Revenue -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-meta text-label-meta uppercase text-on-surface-variant">Settled Revenue</span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-numeric-lg text-label-numeric-lg text-on-surface">Rs. 48,920.50</span>
+<div class="w-full h-1.5 rounded-full bg-surface-container-low overflow-hidden">
+<div class="h-full w-4/5 rounded-full bg-primary"></div>
+</div>
+</div>
+</div>
+<!-- KPI 3: Pending / Drafts -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-meta text-label-meta uppercase text-on-surface-variant">Pending / Drafts</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">schedule</span>
+</div>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-label-numeric-lg text-label-numeric-lg text-on-surface">14</span>
+<span class="font-label-numeric-md text-label-numeric-md text-on-surface-variant">(Rs. 1,840.00)</span>
+</div>
+</div>
+<!-- KPI 4: Avg. Basket Size -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-meta text-label-meta uppercase text-on-surface-variant">Avg. Basket Size</span>
+<span class="material-symbols-outlined text-[18px] text-primary">shopping_basket</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-label-numeric-lg text-label-numeric-lg text-on-surface">Rs. 38.10</span>
+<span class="font-body-sm text-body-sm text-primary font-medium">+4.2% vs last mo</span>
+</div>
+</div>
+</div>
+<!-- Filter & Search Toolbar -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<!-- Search Input -->
+<div class="relative flex-1 min-w-0">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span>
+<input class="w-full pl-9 pr-3 py-2 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm transition-all" id="invoiceSearch" placeholder="Search by invoice #, customer name, or SKU..." type="text">
+</div>
+<!-- Status Filter Pills -->
+<div class="flex flex-wrap items-center gap-space-xs" id="statusPills">
+<button class="status-pill px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label-meta text-label-meta uppercase transition-colors" data-status="all" type="button">All</button>
+<button class="status-pill px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high font-label-meta text-label-meta uppercase transition-colors" data-status="settled" type="button">Settled</button>
+<button class="status-pill px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high font-label-meta text-label-meta uppercase transition-colors" data-status="pending" type="button">Pending</button>
+<button class="status-pill px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high font-label-meta text-label-meta uppercase transition-colors" data-status="refunded" type="button">Refunded</button>
+<button class="status-pill px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high font-label-meta text-label-meta uppercase transition-colors" data-status="draft" type="button">Draft</button>
+</div>
+<!-- Mode Dropdown & Date Range -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="relative">
+<select class="appearance-none pl-3 pr-8 py-2 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm font-medium focus:outline-none cursor-pointer" id="modeFilter">
+<option value="all">All Modes (Supermarket, Boutique, Cafe, Wholesale)</option>
+<option value="Supermarket">Supermarket</option>
+<option value="Boutique">Boutique</option>
+<option value="Cafe">Cafe</option>
+<option value="Wholesale">Wholesale</option>
+</select>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none">expand_more</span>
+</div>
+<button class="flex items-center gap-space-xs px-3 py-2 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-body-sm text-body-sm font-medium transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">calendar_today</span>
+<span>Last 30 Days</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Saved Invoices Data Table -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="py-3.5 pl-5 pr-3 w-10">
+<input class="w-4 h-4 rounded accent-primary cursor-pointer" id="selectAllCheckbox" type="checkbox">
+</th>
+<th class="py-3.5 px-3 font-label-meta text-label-meta uppercase text-on-surface-variant">Invoice ID</th>
+<th class="py-3.5 px-3 font-label-meta text-label-meta uppercase text-on-surface-variant">Date &amp; Time</th>
+<th class="py-3.5 px-3 font-label-meta text-label-meta uppercase text-on-surface-variant">Customer</th>
+<th class="py-3.5 px-3 font-label-meta text-label-meta uppercase text-on-surface-variant">Register Mode</th>
+<th class="py-3.5 px-3 font-label-meta text-label-meta uppercase text-on-surface-variant">Payment Method</th>
+<th class="py-3.5 px-3 font-label-meta text-label-meta uppercase text-on-surface-variant">Status</th>
+<th class="py-3.5 px-3 font-label-meta text-label-meta uppercase text-on-surface-variant text-right">Total Amount</th>
+<th class="py-3.5 pl-3 pr-5 font-label-meta text-label-meta uppercase text-on-surface-variant text-right">Actions</th>
+</tr>
+</thead>
+<tbody id="invoicesTableBody">
+<!-- Row 1 -->
+<tr class="invoice-row hover:bg-surface-container-low/60 transition-colors" data-mode="Supermarket" data-search="#bp-2024-8841 elena rostova supermarket" data-status="settled">
+<td class="py-4 pl-5 pr-3">
+<input class="row-checkbox w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface whitespace-nowrap">#BP-2024-8841</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface-variant whitespace-nowrap">Oct 24, 2024 · 14:32</td>
+<td class="py-4 px-3">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-on-surface font-medium">Elena Rostova</span>
+<span class="px-1.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-meta text-label-meta uppercase">Gold</span>
+</div>
+</td>
+<td class="py-4 px-3 font-body-md text-body-md text-on-surface-variant">Supermarket</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface">Card / POS</td>
+<td class="py-4 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-meta text-label-meta">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  Settled &amp; Paid
+                </span>
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface text-right whitespace-nowrap">Rs. 144.68</td>
+<td class="py-4 pl-3 pr-5 text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="View / Print" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Download PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Duplicate" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="invoice-row hover:bg-surface-container-low/60 transition-colors" data-mode="Boutique" data-search="#bp-2024-8840 marcus vance boutique" data-status="settled">
+<td class="py-4 pl-5 pr-3">
+<input class="row-checkbox w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface whitespace-nowrap">#BP-2024-8840</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface-variant whitespace-nowrap">Oct 24, 2024 · 13:18</td>
+<td class="py-4 px-3">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-on-surface font-medium">Marcus Vance</span>
+</div>
+</td>
+<td class="py-4 px-3 font-body-md text-body-md text-on-surface-variant">Boutique</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface">QR Instant</td>
+<td class="py-4 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-meta text-label-meta">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  Settled &amp; Paid
+                </span>
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface text-right whitespace-nowrap">Rs. 312.00</td>
+<td class="py-4 pl-3 pr-5 text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="View / Print" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Download PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Duplicate" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="invoice-row hover:bg-surface-container-low/60 transition-colors" data-mode="Wholesale" data-search="#bp-2024-8839 nordic roast co wholesale" data-status="pending">
+<td class="py-4 pl-5 pr-3">
+<input class="row-checkbox w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface whitespace-nowrap">#BP-2024-8839</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface-variant whitespace-nowrap">Oct 24, 2024 · 11:05</td>
+<td class="py-4 px-3">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-on-surface font-medium">Nordic Roast Co.</span>
+<span class="px-1.5 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-meta text-label-meta uppercase">B2B</span>
+</div>
+</td>
+<td class="py-4 px-3 font-body-md text-body-md text-on-surface-variant">Wholesale</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface">Card / POS</td>
+<td class="py-4 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-meta text-label-meta">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  Pending
+                </span>
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface text-right whitespace-nowrap">Rs. 890.50</td>
+<td class="py-4 pl-3 pr-5 text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="View / Print" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Download PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Duplicate" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="invoice-row hover:bg-surface-container-low/60 transition-colors" data-mode="Cafe" data-search="#bp-2024-8838 clara chen cafe" data-status="settled">
+<td class="py-4 pl-5 pr-3">
+<input class="row-checkbox w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface whitespace-nowrap">#BP-2024-8838</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface-variant whitespace-nowrap">Oct 24, 2024 · 09:47</td>
+<td class="py-4 px-3">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-on-surface font-medium">Clara Chen</span>
+<span class="px-1.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-meta text-label-meta uppercase">Silver</span>
+</div>
+</td>
+<td class="py-4 px-3 font-body-md text-body-md text-on-surface-variant">Cafe</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface">Loyalty Pts</td>
+<td class="py-4 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-meta text-label-meta">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  Settled &amp; Paid
+                </span>
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface text-right whitespace-nowrap">Rs. 24.80</td>
+<td class="py-4 pl-3 pr-5 text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="View / Print" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Download PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Duplicate" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="invoice-row hover:bg-surface-container-low/60 transition-colors" data-mode="Boutique" data-search="#bp-2024-8837 julian mercer boutique" data-status="refunded">
+<td class="py-4 pl-5 pr-3">
+<input class="row-checkbox w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface whitespace-nowrap">#BP-2024-8837</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface-variant whitespace-nowrap">Oct 23, 2024 · 17:52</td>
+<td class="py-4 px-3">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-on-surface font-medium">Julian Mercer</span>
+</div>
+</td>
+<td class="py-4 px-3 font-body-md text-body-md text-on-surface-variant">Boutique</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface">Card / POS</td>
+<td class="py-4 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-meta text-label-meta">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                  Refunded
+                </span>
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-error text-right whitespace-nowrap">-Rs. 78.00</td>
+<td class="py-4 pl-3 pr-5 text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="View / Print" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Download PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Duplicate" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6 -->
+<tr class="invoice-row hover:bg-surface-container-low/60 transition-colors" data-mode="Supermarket" data-search="#bp-2024-8836 walk-in customer supermarket" data-status="draft">
+<td class="py-4 pl-5 pr-3">
+<input class="row-checkbox w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface whitespace-nowrap">#BP-2024-8836</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface-variant whitespace-nowrap">Oct 23, 2024 · 16:14</td>
+<td class="py-4 px-3">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">Walk-in Customer</span>
+</div>
+</td>
+<td class="py-4 px-3 font-body-md text-body-md text-on-surface-variant">Supermarket</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface">Cash</td>
+<td class="py-4 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-meta text-label-meta">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                  Draft
+                </span>
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface text-right whitespace-nowrap">Rs. 52.40</td>
+<td class="py-4 pl-3 pr-5 text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="View / Print" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Download PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Duplicate" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 7 -->
+<tr class="invoice-row hover:bg-surface-container-low/60 transition-colors" data-mode="Cafe" data-search="#bp-2024-8835 soren lindqvist cafe" data-status="settled">
+<td class="py-4 pl-5 pr-3">
+<input class="row-checkbox w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface whitespace-nowrap">#BP-2024-8835</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface-variant whitespace-nowrap">Oct 23, 2024 · 15:09</td>
+<td class="py-4 px-3">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-on-surface font-medium">Soren Lindqvist</span>
+<span class="px-1.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-meta text-label-meta uppercase">Gold</span>
+</div>
+</td>
+<td class="py-4 px-3 font-body-md text-body-md text-on-surface-variant">Cafe</td>
+<td class="py-4 px-3 font-body-sm text-body-sm text-on-surface">QR Instant</td>
+<td class="py-4 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-meta text-label-meta">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  Settled &amp; Paid
+                </span>
+</td>
+<td class="py-4 px-3 font-label-numeric-md text-label-numeric-md text-on-surface text-right whitespace-nowrap">Rs. 19.25</td>
+<td class="py-4 pl-3 pr-5 text-right whitespace-nowrap">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="View / Print" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Download PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" title="Duplicate" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Footer -->
+<div class="bg-surface-container-low px-5 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="paginationCount">Showing 1-7 of 1,284 invoices</span>
+<div class="flex items-center gap-space-xs">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high font-label-numeric-sm text-label-numeric-sm transition-colors" type="button">Prev</button>
+<button class="px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label-numeric-sm text-label-numeric-sm" type="button">1</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high font-label-numeric-sm text-label-numeric-sm transition-colors" type="button">2</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high font-label-numeric-sm text-label-numeric-sm transition-colors" type="button">3</button>
+<span class="px-1 font-label-numeric-sm text-label-numeric-sm text-on-surface-variant">...</span>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high font-label-numeric-sm text-label-numeric-sm transition-colors" type="button">184</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high font-label-numeric-sm text-label-numeric-sm transition-colors" type="button">Next</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const activeLink = document.querySelector('aside nav a[data-path="saved-invoices"]');
+    if (activeLink) {
+      activeLink.classList.remove('text-on-surface-variant', 'hover:bg-surface-container-high', 'hover:text-on-surface');
+      activeLink.classList.add('bg-primary-container', 'text-on-primary-container', 'font-bold');
+    }
+
+    const searchInput = document.getElementById('invoiceSearch');
+    const modeFilter = document.getElementById('modeFilter');
+    const statusPills = document.querySelectorAll('.status-pill');
+    const rows = document.querySelectorAll('.invoice-row');
+    const selectAll = document.getElementById('selectAllCheckbox');
+    const rowCheckboxes = document.querySelectorAll('.row-checkbox');
+    const paginationCount = document.getElementById('paginationCount');
+
+    let currentStatus = 'all';
+
+    function filterTable() {
+      const query = (searchInput.value || '').trim().toLowerCase();
+      const mode = modeFilter.value;
+      let visibleCount = 0;
+
+      rows.forEach((row) => {
+        const matchesStatus = currentStatus === 'all' || row.dataset.status === currentStatus;
+        const matchesMode = mode === 'all' || row.dataset.mode === mode;
+        const matchesSearch = !query || (row.dataset.search || '').includes(query);
+
+        if (matchesStatus && matchesMode && matchesSearch) {
+          row.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          row.classList.add('hidden');
+        }
+      });
+
+      if (paginationCount) {
+        paginationCount.textContent = visibleCount === 7
+          ? 'Showing 1-7 of 1,284 invoices'
+          : `Showing ${visibleCount} filtered invoice${visibleCount === 1 ? '' : 's'}`;
+      }
+    }
+
+    statusPills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        currentStatus = pill.dataset.status;
+        statusPills.forEach((p) => {
+          p.classList.remove('bg-primary', 'text-on-primary');
+          p.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+        pill.classList.add('bg-primary', 'text-on-primary');
+        filterTable();
+      });
+    });
+
+    if (searchInput) searchInput.addEventListener('input', filterTable);
+    if (modeFilter) modeFilter.addEventListener('change', filterTable);
+
+    if (selectAll) {
+      selectAll.addEventListener('change', () => {
+        rowCheckboxes.forEach((cb) => {
+          cb.checked = selectAll.checked;
+        });
+      });
+    }
+  })();
+</script></main></div>
+
+</body></html>
